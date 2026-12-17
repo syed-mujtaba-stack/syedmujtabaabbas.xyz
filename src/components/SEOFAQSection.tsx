@@ -243,7 +243,21 @@ const FAQ_ITEMS: FAQItem[] = [
     tag: 'Profile & Leadership',
     question: 'Who is Syed Mujtaba Abbas and what technologies does he specialize in?',
     answer:
-      'Syed Mujtaba Abbas is an AI-Focused Full-Stack Developer, Agentic AI Engineer, and Founder of AlphaMind, AlphaTech AI, and SetupCI based in Karachi, Pakistan (PKT / UTC+5). He specializes in Next.js 16, React 19, TypeScript, Sanity Headless CMS, Python (FastAPI & Django), OpenAI Agents SDK, Google Gemini API, WhatsApp Cloud API automation, Playwright web scraping, and PyPI CLI package engineering.',
+      'Syed Mujtaba Abbas is a software engineer in Karachi, Pakistan, and founder and CEO of SoftwDocs (softwdocs.site), an engineering studio for software, AI, and cloud systems. He builds full-stack applications and AI automation with Next.js, TypeScript, Sanity CMS, Python, FastAPI, and Django.',
+  },
+  {
+    id: 'faq-softwdocs',
+    tag: 'SoftwDocs',
+    question: 'What does SoftwDocs do?',
+    answer:
+      'SoftwDocs is a software, AI, and cloud engineering studio founded and led by Syed Mujtaba Abbas. It builds custom software and automation around business workflows. Learn more at softwdocs.site.',
+  },
+  {
+    id: 'faq-karachi-services',
+    tag: 'Karachi & Remote',
+    question: 'Which software development services are available in Karachi?',
+    answer:
+      'Based in Karachi, Pakistan, Syed works on full-stack web applications, Next.js and React development, Sanity CMS, Python APIs, AI automation, and cloud delivery. Remote project work is available for suitable requirements.',
   },
   {
     id: 'faq-ecommerce',
@@ -494,20 +508,20 @@ export const SEOFAQSection: React.FC<SEOFAQSectionProps> = ({
                 Engineered for Top-Tier Discovery
               </h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
-                Structured with 7 linked Schema.org JSON-LD entities (`ProfilePage`, `Person`, `ProfessionalService`, `OfferCatalog`, `ItemList`, `FAQPage`, `WebSite`), 80+ high-intent tech keywords, Google Image Sitemap, and `/llms.txt`.
+                Clear profile and service information, structured project and FAQ data, six focused engineering guides, an XML image sitemap, and an AI-readable `/llms.txt` index.
               </p>
               <div className="space-y-2 pt-2 border-t border-white/[0.08] font-mono-tech text-[11px] text-zinc-300">
                 <div className="flex items-center justify-between">
-                  <span className="text-zinc-500">JSON-LD Entities</span>
-                  <span className="text-emerald-400">7 Linked Schemas</span>
+                  <span className="text-zinc-500">Structured data</span>
+                  <span className="text-emerald-400">Profile &amp; work graph</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-zinc-500">Tech Keyword Silos</span>
-                  <span className="text-emerald-400">8 Domains (80+ Terms)</span>
+                  <span className="text-zinc-500">Technology areas</span>
+                  <span className="text-emerald-400">8 focused domains</span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-zinc-500">Indexed Systems</span>
-                  <span className="text-white">25 Projects + Images</span>
+                  <span className="text-zinc-500">Project evidence</span>
+                  <span className="text-white">Selected work &amp; images</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-zinc-500">AI Crawler Index</span>
@@ -531,6 +545,19 @@ export const SEOFAQSection: React.FC<SEOFAQSectionProps> = ({
                     /sitemap.xml Active
                   </a>
                 </div>
+              </div>
+              <div className="border-t border-white/[0.08] pt-3">
+                <div className="mb-2 text-[10px] font-mono-tech uppercase tracking-wider text-zinc-500">
+                  Focused engineering guides
+                </div>
+                <ul className="space-y-1.5 text-xs">
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/software-engineer-karachi/">Software engineer in Karachi</a></li>
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/nextjs-developer-karachi/">Next.js developer in Karachi</a></li>
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/ai-automation-developer/">AI automation developer</a></li>
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/sanity-cms-developer/">Sanity CMS developer</a></li>
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/python-fastapi-developer/">Python &amp; FastAPI developer</a></li>
+                  <li><a className="text-zinc-300 underline decoration-white/20 underline-offset-4 hover:text-white" href="/devops-cloud-engineer/">DevOps &amp; cloud engineer</a></li>
+                </ul>
               </div>
             </div>
           </div>

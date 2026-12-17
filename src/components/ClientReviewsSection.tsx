@@ -272,50 +272,12 @@ export const ClientReviewsSection: React.FC = () => {
     }
   };
 
-  const structuredData = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Syed Mujtaba Abbas',
-    url: 'https://www.syedmujtabaabbas.xyz/',
-    areaServed: 'Pakistan and United Arab Emirates',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: Number(averageRating || 5).toFixed(1),
-      reviewCount: reviews.length,
-      bestRating: 5,
-      worstRating: 1,
-    },
-    review: reviews.slice(0, 5).map((review) => ({
-      '@type': 'Review',
-      author: {
-        '@type': 'Person',
-        name: review.personName,
-      },
-      itemReviewed: {
-        '@type': 'Organization',
-        name: review.companyName,
-      },
-      reviewBody: review.testimonial,
-      reviewRating: {
-        '@type': 'Rating',
-        ratingValue: review.rating,
-        bestRating: 5,
-        worstRating: 1,
-      },
-    })),
-  };
-
   return (
     <section
       id="reviews"
       aria-labelledby="reviews-heading"
       className="relative overflow-hidden border-t border-white/[0.07] bg-[#070709] py-24 sm:py-32"
     >
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-      />
-
       <div className="relative z-10 mx-auto max-w-[1320px] px-5 sm:px-8">
         <div className="mb-12 max-w-3xl space-y-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.18em] text-emerald-300">

@@ -5,7 +5,7 @@
 >
   <url>
     <loc>https://www.syedmujtabaabbas.xyz/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://www.syedmujtabaabbas.xyz/portraits/mujtaba-executive-studio.png</image:loc>
     </image:image>
@@ -93,5 +93,29 @@
     <image:image>
       <image:loc>https://www.syedmujtabaabbas.xyz/projects/aiza-ai-preview.png</image:loc>
     </image:image>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/software-engineer-karachi/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/nextjs-developer-karachi/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/ai-automation-developer/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/sanity-cms-developer/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/python-fastapi-developer/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://www.syedmujtabaabbas.xyz/devops-cloud-engineer/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

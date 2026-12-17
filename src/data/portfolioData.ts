@@ -107,7 +107,7 @@ export const PORTFOLIO_DATA = {
 
   about: {
     leadParagraph:
-      'I am an AI-Focused Full-Stack Developer, Agentic AI Engineer, and Founder based in Karachi, Pakistan. I specialize in connecting modern web interfaces (Next.js, React, TypeScript, Tailwind CSS, Sanity CMS) with resilient Python backends (FastAPI, Django, Flask) and autonomous LLM agent pipelines.',
+      'I am an AI-focused full-stack developer and founder & CEO of SoftwDocs (softwdocs.site), based in Karachi, Pakistan. I build software, AI automation, and cloud systems, connecting modern web interfaces (Next.js, React, TypeScript, Tailwind CSS, Sanity CMS) with resilient Python backends (FastAPI, Django, Flask) and LLM agent workflows.',
     secondaryParagraph:
       'Across 25+ shipped platforms and open-source tools on GitHub (@syed-mujtaba-stack)—including QuantumByte Technologies, EduGenius, SetupCI (published on PyPI), KarachiGum, Fuji Fenix Elevator, Festive Occasions Dubai, and LeadHunter v2—I focus on software that eliminates operational bottlenecks and scales cleanly in production.',
     philosophyTitle: 'Engineering Philosophy',
@@ -1215,19 +1215,19 @@ export const PORTFOLIO_DATA = {
       tags: ['Next.js', 'Python', 'OpenAI Agents SDK', 'Gemini API', 'TypeScript'],
     },
     {
-      id: 'alphatech-ai',
-      role: 'Founder',
-      organization: 'AlphaTech AI',
-      subtitle: 'AI Automation & Full-Stack Software Solutions',
-      period: '2025 — Present',
+      id: 'softwdocs',
+      role: 'Founder & CEO',
+      organization: 'SoftwDocs',
+      subtitle: 'Software, AI & Cloud Engineering · softwdocs.site',
+      period: 'Present',
       current: true,
       description:
-        'Building custom conversational AI agents, business process automation pipelines, and full-stack web platforms.',
+        'Leading a software, AI, and cloud engineering studio that builds custom systems around business workflows, with clear scope and practical delivery.',
       highlights: [
-        'Engineered BotFlow (multi-tenant WhatsApp AI agent builder) and LeadHunter v2 (autonomous Google Maps lead agent).',
-        'Consulted with commercial clients to automate customer support and lead qualification.',
+        'Guide projects from discovery and technical strategy through implementation, verification, and delivery.',
+        'Connect software, AI automation, and cloud infrastructure to solve practical business problems.',
       ],
-      tags: ['WhatsApp Cloud API', 'Next.js', 'Sanity CMS', 'FastAPI', 'Playwright'],
+      tags: ['Software Engineering', 'AI Automation', 'Cloud Systems', 'Full-Stack'],
     },
     {
       id: 'setupci-creator',

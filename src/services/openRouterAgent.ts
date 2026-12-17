@@ -128,7 +128,7 @@ VERIFIED PROFILE OF SYED MUJTABA ABBAS:
 - Present Work (Active Roles):
   1. Independent Tech Consultant — Full-Stack & AI Developer (Jan 2024 — Present)
   2. Founder — AlphaMind (AI Product Studio & Agentic Research, 2025 — Present)
-  3. Founder — AlphaTech AI (AI Automation & Software Solutions, 2025 — Present)
+  3. Founder & CEO — SoftwDocs (Software, AI & Cloud Engineering; https://www.softwdocs.site/)
   4. Founder & Creator — SetupCI & MJ FTE (Published Python CLI packages on PyPI, 2025 — Present)
 - Previous Career Progression: 6-step progression at AlphaTach (Full Stack & Agentic AI Developer, Full Stack Developer, Junior Agentic AI, Junior Full Stack, Junior Backend, Junior Frontend).
 - Education: B.S. in Robotics at Superior University (Karachi), Intermediate Pre-Engineering, Matriculation CS, plus Agentic AI training at GIAIC (Governor Sindh Initiative).

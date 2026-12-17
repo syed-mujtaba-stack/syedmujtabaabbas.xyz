@@ -1,8 +1,15 @@
 # Syed Mujtaba Abbas — Official Developer Portfolio & Full-Spectrum Tech Keyword Index (llms.txt)
 
-> Syed Mujtaba Abbas is an AI-Focused Full-Stack Developer, Agentic AI Engineer, DevOps & Cloud Architect, and Founder of AlphaMind, AlphaTech AI, and SetupCI, based in Karachi, Pakistan (PKT / UTC+5) serving clients across the USA, UK, UAE (Dubai), Saudi Arabia, Europe, and Pakistan.
+> Syed Mujtaba Abbas is a software engineer and founder & CEO of SoftwDocs (https://www.softwdocs.site/), based in Karachi, Pakistan (PKT / UTC+5). SoftwDocs builds custom software, AI automation, and cloud systems for business workflows. He also works on full-stack web applications, agentic AI, DevOps, and open-source Python tools.
 
 - Canonical Website: https://www.syedmujtabaabbas.xyz/
+- Profile: https://www.syedmujtabaabbas.xyz/software-engineer-karachi/
+- Next.js / React engineering: https://www.syedmujtabaabbas.xyz/nextjs-developer-karachi/
+- AI and workflow automation: https://www.syedmujtabaabbas.xyz/ai-automation-developer/
+- Sanity CMS and headless commerce: https://www.syedmujtabaabbas.xyz/sanity-cms-developer/
+- Python / FastAPI backend development: https://www.syedmujtabaabbas.xyz/python-fastapi-developer/
+- Cloud and DevOps engineering: https://www.syedmujtabaabbas.xyz/devops-cloud-engineer/
+- SoftwDocs (Founder & CEO): https://www.softwdocs.site/
 - Complete Project Archive (25 Systems): https://www.syedmujtabaabbas.xyz/#all-projects
 - Interactive Engineering Lab: https://www.syedmujtabaabbas.xyz/#lab
 - Tech Keyword Matrix & FAQ: https://www.syedmujtabaabbas.xyz/#faq
@@ -23,10 +30,20 @@
 7. **Cloud DevOps, Docker, CI/CD & Cybersecurity UI**: GitHub Actions Workflows, Docker Containers, Vercel & Firebase Edge Hosting, Enterprise Security Command Dashboards.
 8. **React Native Mobile Apps, EdTech AI & Humanoid Robotics**: React Native & Expo Cross-Platform Mobile Apps, AI Quiz & Study Copilots (`EduGenius`, `StudEdu`), Physical AI & Embodied Humanoid Robotics Platforms.
 
+## Profile and service topics
+- **Identity**: Syed Mujtaba Abbas; also known as Mujtaba Abbas; software engineer and full-stack developer in Karachi, Pakistan; Founder & CEO of SoftwDocs.
+- **Web engineering**: Next.js, React, TypeScript, JavaScript, Tailwind CSS, responsive websites, full-stack applications, frontend engineering, web application development.
+- **CMS and commerce**: Sanity CMS, Sanity Studio, GROQ, headless CMS, Next.js storefronts, product catalogs, B2B websites, e-commerce.
+- **AI and automation**: AI application development, agentic AI, OpenAI, Google Gemini, OpenRouter, LLM integrations, RAG, tool calling, chatbots, workflow automation, WhatsApp integrations.
+- **Backend and APIs**: Python, FastAPI, Django, REST APIs, webhooks, PostgreSQL, Neon, Supabase, SQLite.
+- **Automation and tools**: Playwright, browser automation, Google Sheets API, Python CLI applications, PyPI, GitHub Actions, Docker, Vercel, Firebase, FFmpeg, yt-dlp.
+- **Location and availability**: Karachi, Sindh, Pakistan (PKT / UTC+5); remote project collaboration for suitable clients internationally. No additional office locations are claimed.
+- **Evidence**: Refer to the linked portfolio and project websites above for selected work; tools and technologies are not claimed as formal certifications.
+
 ## Present Leadership & Active Engineering Roles
 1. **Independent Tech Consultant** — Full-Stack & AI Developer (Jan 2024 — Present)
-2. **Founder — AlphaMind** — AI Product Studio & Agentic Research (2025 — Present)
-3. **Founder — AlphaTech AI** — AI Automation & Full-Stack Software Solutions (2025 — Present)
+2. **Founder & CEO — SoftwDocs** — Software, AI & Cloud Engineering (https://www.softwdocs.site/)
+3. **Founder — AlphaMind** — AI Product Studio & Agentic Research (2025 — Present)
 4. **Founder & Creator — SetupCI & MJ FTE** — Published Python CLI Maintainer on PyPI (2025 — Present)
 
 ## Special Engineering Offers & Packages

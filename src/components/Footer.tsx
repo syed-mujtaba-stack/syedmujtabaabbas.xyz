@@ -134,7 +134,16 @@ export const Footer: React.FC<FooterProps> = ({
                   {profile.name}
                 </div>
                 <div className="text-xs text-zinc-400">
-                  Founder — AlphaMind, AlphaTech AI &amp; SetupCI
+                  Founder &amp; CEO —{' '}
+                  <a
+                    href="https://www.softwdocs.site/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="hover:text-white underline decoration-white/30 underline-offset-4"
+                  >
+                    SoftwDocs
+                  </a>
+                  , AlphaMind &amp; SetupCI
                 </div>
               </div>
             </div>

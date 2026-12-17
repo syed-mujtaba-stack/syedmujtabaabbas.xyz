@@ -163,7 +163,19 @@ export const ExperienceTimeline: React.FC = () => {
                             </div>
                             <div className="text-xs text-zinc-400 mt-0.5">
                               <span className="text-zinc-200 font-medium">
-                                {item.organization}
+                                {item.id === 'softwdocs' ? (
+                                  <a
+                                    href="https://www.softwdocs.site/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    onClick={(event) => event.stopPropagation()}
+                                    className="hover:text-white underline decoration-white/30 underline-offset-4"
+                                  >
+                                    {item.organization}
+                                  </a>
+                                ) : (
+                                  item.organization
+                                )}
                               </span>{' '}
                               · {item.subtitle}
                             </div>
@@ -229,7 +241,7 @@ export const ExperienceTimeline: React.FC = () => {
               <div>
                 <div className="text-sm font-bold text-white">Syed Mujtaba Abbas</div>
                 <div className="text-xs text-zinc-300 mt-0.5">
-                  Founder (AlphaMind, AlphaTech AI, SetupCI) &amp; Consultant
+                  Founder &amp; CEO of SoftwDocs · Founder of AlphaMind and SetupCI · Consultant
                 </div>
                 <div className="text-[11px] text-zinc-400 mt-1">
                   B.S. in Robotics · GIAIC Agentic AI
