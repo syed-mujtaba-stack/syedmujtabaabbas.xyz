@@ -14,8 +14,10 @@
 - Interactive Engineering Lab: https://www.syedmujtabaabbas.xyz/#lab
 - Tech Keyword Matrix & FAQ: https://www.syedmujtabaabbas.xyz/#faq
 - GitHub: https://github.com/syed-mujtaba-stack
-- LinkedIn: https://www.linkedin.com/in/creative-mujtaba
-- X (Twitter): https://x.com/mujtaba_ai
+- LinkedIn: https://www.linkedin.com/in/mjsyed/
+- X (Twitter): https://x.com/SyedMujtab4335
+- Instagram: https://www.instagram.com/m.j_syed/
+- Facebook: https://www.facebook.com/syedmujtabaabbas.xyz/
 - PyPI (SetupCI): https://pypi.org/project/setupci/
 - Direct Email: abbasmujtaba125@gmail.com
 - WhatsApp & Phone: +92 346 0630802 (https://wa.me/923460630802)

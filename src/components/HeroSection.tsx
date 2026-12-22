@@ -209,7 +209,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenDossier }) => {
                   <Github className="h-4 w-4" />
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/creative-mujtaba"
+                  href="https://www.linkedin.com/in/mjsyed/"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn Profile"

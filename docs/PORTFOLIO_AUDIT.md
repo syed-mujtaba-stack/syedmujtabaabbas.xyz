@@ -24,8 +24,10 @@
 - **Email (Verified):** `abbasmujtaba125@gmail.com` (`mailto:abbasmujtaba125@gmail.com`)
 - **Phone / WhatsApp (Verified):** `+92 346 0630802` (`tel:+923460630802` / `https://wa.me/923460630802`)
 - **GitHub (Verified):** [https://github.com/syed-mujtaba-stack](https://github.com/syed-mujtaba-stack) (200+ public repositories)
-- **LinkedIn (Sourced from GitHub Profile README):** [https://www.linkedin.com/in/creative-mujtaba](https://www.linkedin.com/in/creative-mujtaba) *(Note: `syedmujtabaabbas.xyz` noted LinkedIn was pending verification on the main site, while `github.com/syed-mujtaba-stack` README links `/in/creative-mujtaba`. Both facts are transparently documented in `portfolioData.ts`.)*
-- **X / Twitter (Sourced from GitHub Profile Metadata):** [@SyedMujtab4335](https://x.com/SyedMujtab4335)
+- **LinkedIn (Linked from the public GitHub profile):** [https://www.linkedin.com/in/mjsyed/](https://www.linkedin.com/in/mjsyed/)
+- **X / Twitter (Linked from the public GitHub profile):** [@SyedMujtab4335](https://x.com/SyedMujtab4335)
+- **Instagram (Linked from the public GitHub profile):** [@m.j_syed](https://www.instagram.com/m.j_syed/)
+- **Facebook (Linked from the public GitHub profile):** [syedmujtabaabbas.xyz](https://www.facebook.com/syedmujtabaabbas.xyz/)
 
 ---
 

@@ -389,6 +389,23 @@ export const Footer: React.FC<FooterProps> = ({
           </div>
         </div>
 
+        <nav
+          aria-label="Engineering specialties"
+          className="flex flex-col gap-3 border-b border-white/[0.08] py-6 sm:flex-row sm:items-center sm:gap-6"
+        >
+          <span className="shrink-0 text-xs font-semibold uppercase tracking-wider text-white">
+            Engineering specialties
+          </span>
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-xs">
+            <li><a href="/software-engineer-karachi/" className="hover:text-white transition-colors">Software Engineer in Karachi</a></li>
+            <li><a href="/nextjs-developer-karachi/" className="hover:text-white transition-colors">Next.js Developer</a></li>
+            <li><a href="/ai-automation-developer/" className="hover:text-white transition-colors">AI Automation Developer</a></li>
+            <li><a href="/sanity-cms-developer/" className="hover:text-white transition-colors">Sanity CMS Developer</a></li>
+            <li><a href="/python-fastapi-developer/" className="hover:text-white transition-colors">Python &amp; FastAPI Developer</a></li>
+            <li><a href="/devops-cloud-engineer/" className="hover:text-white transition-colors">DevOps &amp; Cloud Engineer</a></li>
+          </ul>
+        </nav>
+
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
           <div className="flex flex-wrap items-center gap-2">
@@ -408,7 +425,7 @@ export const Footer: React.FC<FooterProps> = ({
               <Github className="h-4 w-4" />
             </a>
             <a
-              href="https://www.linkedin.com/in/creative-mujtaba"
+              href="https://www.linkedin.com/in/mjsyed/"
               target="_blank"
               rel="noopener noreferrer"
               className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-[#101014] text-zinc-400 hover:border-white/25 hover:text-white transition-colors"

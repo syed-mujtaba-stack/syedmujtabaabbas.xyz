@@ -502,22 +502,22 @@ export const SEOFAQSection: React.FC<SEOFAQSectionProps> = ({
             <div className="lg:col-span-4 rounded-2xl border border-white/10 bg-[#0C0C10]/95 p-6 space-y-4">
               <div className="flex items-center gap-2 text-xs font-semibold text-emerald-400">
                 <Sparkles className="h-4 w-4" />
-                <span>Global Search &amp; AI-Index Ready</span>
+                <span>Technical SEO Foundation</span>
               </div>
               <h3 className="font-display text-xl font-bold text-white">
-                Engineered for Top-Tier Discovery
+                Clear, Crawlable Service Information
               </h3>
               <p className="text-xs text-zinc-400 leading-relaxed">
-                Clear profile and service information, structured project and FAQ data, six focused engineering guides, an XML image sitemap, and an AI-readable `/llms.txt` index.
+                Consistent profile details, focused service guides, project evidence, and an XML sitemap help search engines understand the site. Rankings still depend on relevance, useful content, and trusted references.
               </p>
               <div className="space-y-2 pt-2 border-t border-white/[0.08] font-mono-tech text-[11px] text-zinc-300">
                 <div className="flex items-center justify-between">
                   <span className="text-zinc-500">Structured data</span>
-                  <span className="text-emerald-400">Profile &amp; work graph</span>
+                  <span className="text-emerald-400">Person &amp; service graph</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-zinc-500">Technology areas</span>
-                  <span className="text-emerald-400">8 focused domains</span>
+                  <span className="text-emerald-400">Service-specific pages</span>
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-zinc-500">Project evidence</span>
@@ -531,7 +531,7 @@ export const SEOFAQSection: React.FC<SEOFAQSectionProps> = ({
                     rel="noopener noreferrer"
                     className="text-white underline hover:text-emerald-300"
                   >
-                    /llms.txt Active
+                    View index
                   </a>
                 </div>
                 <div className="flex items-center justify-between">
@@ -542,7 +542,7 @@ export const SEOFAQSection: React.FC<SEOFAQSectionProps> = ({
                     rel="noopener noreferrer"
                     className="text-white underline hover:text-emerald-300"
                   >
-                    /sitemap.xml Active
+                    View sitemap
                   </a>
                 </div>
               </div>
